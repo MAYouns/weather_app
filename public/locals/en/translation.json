@@ -1,0 +1,18 @@
+{
+    "cairo": "Cairo",
+    "english": "English",
+    "arabic": "العربية",
+    "clear": "Clear",
+    "mostlyClear": "Mostly Clear",
+    "partlyCloudy": "Partly Cloudy",
+    "cloudy": "Cloudy",
+    "fog": "Fog",
+    "lightRain": "Light Rain",
+    "moderateRain": "Moderate Rain",
+    "heavyRain": "Heavy Rain",
+    "snowfall": "Snowfall",
+    "thunderstorm": "Thunderstorm",
+    "unknown": "Unknown",
+    "low": "Low",
+    "high": "High"
+}

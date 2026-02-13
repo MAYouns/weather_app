@@ -1,0 +1,14 @@
+@font-face {
+    font-family: lateef;
+    src: url("/public/fonts/lateef/Lateef-Regular.ttf");
+}
+
+.lateef {
+    font-family: lateef;
+}
+
+body {
+    font-family: lateef;
+    background-color: #0048ca;
+    font-size: 25px;
+}

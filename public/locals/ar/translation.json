@@ -1,0 +1,18 @@
+{
+    "cairo": "القاهرة",
+    "english": "English",
+    "arabic": "العربية",
+    "clear": "صافي",
+    "mostlyClear": "صافي غالبًا",
+    "partlyCloudy": "غيوم خفيفة",
+    "cloudy": "غائم",
+    "fog": "ضباب",
+    "lightRain": "مطر خفيف",
+    "moderateRain": "مطر متوسط",
+    "heavyRain": "مطر غزير",
+    "snowfall": "ثلج",
+    "thunderstorm": "عاصفة رعدية",
+    "unknown": "حالة غير معروفة",
+    "low": "منخفض",
+    "high": "مرتفع"
+}
